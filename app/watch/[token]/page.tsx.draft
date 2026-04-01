@@ -1,0 +1,39 @@
+'use client'
+
+import { useState, useEffect } from 'react'
+import { useParams } from 'next/navigation'
+import { generatedLinkApi } from '@/lib/api'
+import MediaPlayer from '@/components/MediaPlayer'
+import toast from 'react-hot-toast'
+import Link from 'next/link'
+
+export default function WatchPage() {
+  const params = useParams()
+  const token = params.token as string
+  const [loading, setLoading] = useState(true)
+  const [error, setError] = useState<string | null>(null)
+  const [validData, setValidData] = useState<{
+    contentId: number
+    videoLink?: string
+    videoFileName?: string // We need to fetch this if we want to play it!
+    videoName?: string // Need to fetch details
+    deviceId: string
+  } | null>(null)
+  
+  // We need to fetch content details after validation because validateAndLockLink only returns ID and link.
+  // Actually, validateAndLockLink returns contentId and videoLink. 
+  // But to play uploaded video, we need video_file_name.
+  // And to show title, we need video_name.
+  // The current API generatedLinkApi.validateAndLockLink only returns minimal info.
+  // I should update the RPC to return more info OR fetch content details separately.
+  // BUT fetching content details usually requires auth (RLS).
+  // SO the RPC *should* return everything needed for the public page.
+  
+  // I will update the RPC function to return video_file_name, video_name, etc.
+  
+  useEffect(() => {
+    // ... logic ...
+  }, [])
+  
+  return <div>...</div>
+}

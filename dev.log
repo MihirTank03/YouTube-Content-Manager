@@ -1,0 +1,76 @@
+
+> youtube-content-manager@0.1.0 dev
+> next dev -H 0.0.0.0
+
+ ⚠ Port 3000 is in use, trying 3001 instead.
+   ▲ Next.js 14.0.4
+   - Local:        http://localhost:3001
+   - Network:      http://0.0.0.0:3001
+   - Environments: .env.local
+
+ ✓ Ready in 2.9s
+ ○ Compiling /login ...
+[baseline-browser-mapping] The data in this module is over two months old.  To ensure accurate Baseline data, please update: `npm i baseline-browser-mapping@latest -D`
+ ✓ Compiled /login in 4.7s (631 modules)
+ ✓ Compiled in 929ms (327 modules)
+ ✓ Compiled in 3.5s (612 modules)
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ⨯ TypeError: __webpack_require__.C is not a function
+    at /home/taksh/Documents/saumilbhai/youtubeavd/.next/server/app/login/page.js:263:21
+    at Object.<anonymous> (/home/taksh/Documents/saumilbhai/youtubeavd/.next/server/app/login/page.js:268:3)
+    at Module._compile (node:internal/modules/cjs/loader:1521:14)
+    at Module._extensions..js (node:internal/modules/cjs/loader:1623:10)
+    at Module.load (node:internal/modules/cjs/loader:1266:32)
+    at Module._load (node:internal/modules/cjs/loader:1091:12)
+    at Module.require (node:internal/modules/cjs/loader:1289:19)
+    at mod.require (/home/taksh/Documents/saumilbhai/youtubeavd/node_modules/next/dist/server/require-hook.js:65:28)
+    at require (node:internal/modules/helpers:182:18)
+    at requirePage (/home/taksh/Documents/saumilbhai/youtubeavd/node_modules/next/dist/server/require.js:109:84)
+    at /home/taksh/Documents/saumilbhai/youtubeavd/node_modules/next/dist/server/load-components.js:59:84
+    at async loadComponentsImpl (/home/taksh/Documents/saumilbhai/youtubeavd/node_modules/next/dist/server/load-components.js:59:26)
+    at async DevServer.findPageComponentsImpl (/home/taksh/Documents/saumilbhai/youtubeavd/node_modules/next/dist/server/next-server.js:671:36) {
+  page: '/login'
+}
+ ○ Compiling /_error ...
+ ✓ Compiled /_error in 5s (772 modules)
+ ✓ Compiled in 539ms (772 modules)
+ ⚠ Fast Refresh had to perform a full reload due to a runtime error.
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, rename '/home/taksh/Documents/saumilbhai/youtubeavd/.next/cache/webpack/client-development/1.pack.gz_' -> '/home/taksh/Documents/saumilbhai/youtubeavd/.next/cache/webpack/client-development/1.pack.gz'
+<w> [webpack.cache.PackFileCacheStrategy] Caching failed for pack: Error: ENOENT: no such file or directory, rename '/home/taksh/Documents/saumilbhai/youtubeavd/.next/cache/webpack/server-development/8.pack.gz_' -> '/home/taksh/Documents/saumilbhai/youtubeavd/.next/cache/webpack/server-development/8.pack.gz'
+ ✓ Compiled in 10.1s (791 modules)
+ ○ Compiling /not-found ...
+ ✓ Compiled /not-found in 1010ms (777 modules)
+ ⚠ Fast Refresh had to perform a full reload. Read more: https://nextjs.org/docs/messages/fast-refresh-reload
+ ✓ Compiled in 2s (450 modules)
+ ✓ Compiled in 1000ms (450 modules)
+ ⨯ SyntaxError: Unexpected non-whitespace character after JSON at position 361
+    at JSON.parse (<anonymous>)
+    at loadManifest (/home/taksh/Documents/saumilbhai/youtubeavd/node_modules/next/dist/server/load-manifest.js:30:27)
+    at loadManifestWithRetries (/home/taksh/Documents/saumilbhai/youtubeavd/node_modules/next/dist/server/load-components.js:34:51)
+    at async Promise.all (index 0)
+    at async loadComponentsImpl (/home/taksh/Documents/saumilbhai/youtubeavd/node_modules/next/dist/server/load-components.js:62:100)
+    at async DevServer.findPageComponentsImpl (/home/taksh/Documents/saumilbhai/youtubeavd/node_modules/next/dist/server/next-server.js:671:36)
+    at async DevServer.findPageComponents (/home/taksh/Documents/saumilbhai/youtubeavd/node_modules/next/dist/server/dev/next-dev-server.js:562:20)
+    at async DevServer.renderPageComponent (/home/taksh/Documents/saumilbhai/youtubeavd/node_modules/next/dist/server/base-server.js:1831:24)
+    at async DevServer.renderToResponseImpl (/home/taksh/Documents/saumilbhai/youtubeavd/node_modules/next/dist/server/base-server.js:1881:32)
+    at async DevServer.pipeImpl (/home/taksh/Documents/saumilbhai/youtubeavd/node_modules/next/dist/server/base-server.js:909:25)
+    at async NextNodeServer.handleCatchallRenderRequest (/home/taksh/Documents/saumilbhai/youtubeavd/node_modules/next/dist/server/next-server.js:266:17)
+    at async DevServer.handleRequestImpl (/home/taksh/Documents/saumilbhai/youtubeavd/node_modules/next/dist/server/base-server.js:805:17) {
+  page: '/login'
+}
+ ⨯ SyntaxError: Unexpected non-whitespace character after JSON at position 361
+    at JSON.parse (<anonymous>)
+    at loadManifest (/home/taksh/Documents/saumilbhai/youtubeavd/node_modules/next/dist/server/load-manifest.js:30:27)
+    at loadManifestWithRetries (/home/taksh/Documents/saumilbhai/youtubeavd/node_modules/next/dist/server/load-components.js:34:51)
+    at async Promise.all (index 0)
+    at async loadComponentsImpl (/home/taksh/Documents/saumilbhai/youtubeavd/node_modules/next/dist/server/load-components.js:62:100)
+    at async DevServer.findPageComponentsImpl (/home/taksh/Documents/saumilbhai/youtubeavd/node_modules/next/dist/server/next-server.js:671:36)
+    at async DevServer.findPageComponents (/home/taksh/Documents/saumilbhai/youtubeavd/node_modules/next/dist/server/dev/next-dev-server.js:562:20)
+    at async DevServer.renderErrorToResponseImpl (/home/taksh/Documents/saumilbhai/youtubeavd/node_modules/next/dist/server/base-server.js:2050:26)
+    at async pipe.req.req (/home/taksh/Documents/saumilbhai/youtubeavd/node_modules/next/dist/server/base-server.js:1975:30)
+    at async DevServer.pipeImpl (/home/taksh/Documents/saumilbhai/youtubeavd/node_modules/next/dist/server/base-server.js:909:25)
+    at async NextNodeServer.handleCatchallRenderRequest (/home/taksh/Documents/saumilbhai/youtubeavd/node_modules/next/dist/server/next-server.js:281:21)
+    at async DevServer.handleRequestImpl (/home/taksh/Documents/saumilbhai/youtubeavd/node_modules/next/dist/server/base-server.js:805:17)
+ ✓ Compiled in 2.4s (450 modules)
+ ✓ Compiled in 1833ms (791 modules)
+ ✓ Compiled in 1308ms (448 modules)
